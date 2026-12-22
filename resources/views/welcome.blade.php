@@ -28,6 +28,8 @@
         <div class="row">
             <div class="col-2"></div>
             <div class="col">
+                <h1 id="myh1"></h1>
+                <div id="Location"></div>
                 <form action="#" method="get" data-bs-validate novalidate>
                     <div class="row">
                         <div class="sm:col-6 mb-4">
@@ -137,6 +139,15 @@
     console.log( null + 1);
     console.log( undefined + 1);
     console.log( " \t \n" - 2);
+
+    document.getElementById("myh1").innerHTML = "MyH1 Text";
+
+    let i = 0;
+
+    const btn = document.getElementById("btn");
+    btn.addEventListener("click", function () {
+        document.getElementById("Location").innerHTML = `<h1>${i++}</h1>`;
+    });
     </script>
 </body>
 
