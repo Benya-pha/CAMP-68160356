@@ -213,7 +213,7 @@
 }
 
 .wallpaper {
-    background-image: url('../wallpaper.png');
+   /* background-image: url('../wallpaper.png');*/
     background-size: cover;
     background-position: center;
     width: 100%;
@@ -221,7 +221,7 @@
 }
 
 body {
-    background-image: url('../wallpaper.png');
+   /* background-image: url('../wallpaper.png');*/
     background-size: cover;
     background-position: center;
     margin: 0;
